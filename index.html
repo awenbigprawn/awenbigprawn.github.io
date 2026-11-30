@@ -6,7 +6,7 @@
 <title>Yuwen Shen — RT-Linux for Robotics</title>
 <meta name="description" content="Yuwen Shen (沈郁文), PhD researcher at KU Leuven &amp; VUB. RT-Linux, Linux kernel scheduling and robotics systems." />
 <meta name="author" content="Yuwen Shen" />
-<meta name="keywords" content="Yuwen Shen, 沈郁文, RT-Linux, PREEMPT_RT, Linux kernel, real-time scheduling, robotics, KU Leuven, VUB, SentryRT" />
+<meta name="keywords" content="Yuwen Shen, 沈郁文, RT-Linux, PREEMPT_RT, Linux kernel, real-time scheduling, robotics, RealSense, depth camera, KU Leuven, VUB, SentryRT" />
 <meta name="robots" content="index, follow, max-image-preview:large" />
 
 <!-- 站点地址：https://awenbigprawn.github.io -->
@@ -35,7 +35,7 @@
   "jobTitle": "PhD Researcher",
   "description": "PhD researcher at KU Leuven and VUB working on RT-Linux, Linux kernel scheduling and robotic systems.",
   "email": "mailto:yuwen.shen@vub.be",
-  "knowsAbout": ["RT-Linux", "PREEMPT_RT", "Linux kernel", "Real-time scheduling", "Robotics", "Embedded systems", "SLAM"],
+  "knowsAbout": ["RT-Linux", "PREEMPT_RT", "Linux kernel", "Real-time scheduling", "Robotics", "RealSense", "Embedded systems", "SLAM"],
   "knowsLanguage": ["zh", "en", "de"],
   "affiliation": [
     { "@type": "Organization", "name": "KU Leuven" },
@@ -294,6 +294,15 @@
     letter-spacing:1px;color:var(--cyan);margin-top:16px;text-transform:uppercase;
   }
   .pub-link:hover{text-shadow:0 0 16px rgba(56,225,255,.6)}
+  .authors{font-family:var(--mono);font-size:12px;color:var(--ink-3);line-height:1.8;margin:-2px 0 10px}
+  .res-links{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:14px}
+  .res-links a,.res-links .soon{
+    font-family:var(--mono);font-size:10.5px;letter-spacing:.8px;text-transform:uppercase;
+    color:var(--cyan);border:1px solid rgba(56,225,255,.28);padding:3px 9px;border-radius:2px;
+    background:rgba(56,225,255,.05);transition:.2s;
+  }
+  .res-links a:hover{background:rgba(56,225,255,.14);border-color:var(--cyan);box-shadow:0 0 14px rgba(56,225,255,.2)}
+  .res-links .soon{color:var(--ink-3);border-color:var(--line);background:transparent}
 
   /* ---------- timeline ---------- */
   .tl{position:relative;padding-left:30px}
@@ -611,6 +620,27 @@
 <section id="publications">
   <div class="wrap">
     <div class="sec-head"><span class="sec-idx">02</span><h2 data-en="Publications" data-zh="发表论文">Publications</h2><div class="rule"></div><span class="dot"></span></div>
+
+    <article class="pub reveal">
+      <div class="pub-top">
+        <span class="pub-year">2026</span>
+        <span class="badge" data-en="First author · RTNS" data-zh="第一作者 · RTNS">First author · RTNS</span>
+      </div>
+      <h3>
+        <a href="https://antonio.paolillo.be/publications/conferences/rtns26_shen_realsense_preprint.pdf" target="_blank" rel="noopener">
+          From Threads to Fresh Frames: Cross-Layer Modeling and Scheduling of RealSense on Linux
+        </a>
+      </h3>
+      <div class="authors">Yuwen Shen, Constantin Scholz, Bram Vanderborght, Wouter Joosen, Antonio Paolillo.</div>
+      <div class="venue"><a href="https://2026.rtns-conference.org/" target="_blank" rel="noopener">RTNS 2026</a> · Toulouse, France · November 2026</div>
+      <div class="res-links">
+        <span class="soon" data-en="PDF (to appear)" data-zh="PDF（待发布）">PDF (to appear)</span>
+        <a href="https://antonio.paolillo.be/publications/conferences/rtns26_shen_realsense_preprint.pdf" target="_blank" rel="noopener">Preprint</a>
+        <a href="https://antonio.paolillo.be/publications/conferences/rtns26_shen_realsense_slides.pdf" target="_blank" rel="noopener">Slides</a>
+        <span class="soon" data-en="DOI (to appear)" data-zh="DOI（待发布）">DOI (to appear)</span>
+        <a href="https://github.com/softwarelanguageslab/rtns26-realsense" target="_blank" rel="noopener">Artifacts</a>
+      </div>
+    </article>
 
     <article class="pub reveal">
       <div class="pub-top">
