@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# ⚠️ 上线后把下面这行替换成你的真实域名
+Sitemap: https://awenbigprawn.github.io/sitemap.xml
